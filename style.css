@@ -1,0 +1,182 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #f8f4ed;
+    color: #332923;
+    line-height: 1.8;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 420px;
+    background: linear-gradient(
+        rgba(35, 20, 15, 0.78),
+        rgba(35, 20, 15, 0.85)
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+    border-bottom: 6px solid #c49a55;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.location {
+    color: #e3bd7b;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 8vw, 70px);
+    margin: 15px 0;
+}
+
+.tagline {
+    font-size: 19px;
+    color: #f0dfca;
+    margin-bottom: 30px;
+}
+
+.explore-btn {
+    display: inline-block;
+    background-color: #b78345;
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 5px;
+    transition: 0.3s;
+    font-family: Arial, sans-serif;
+}
+
+.explore-btn:hover {
+    background-color: #8f5b2d;
+}
+
+/* Main Content */
+
+.container {
+    max-width: 850px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+.intro {
+    text-align: center;
+    padding: 25px 10px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #79432f;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 17px;
+}
+
+.history-section {
+    padding: 25px 10px;
+    border-bottom: 1px solid #dfd2c0;
+}
+
+.history-section p {
+    margin-bottom: 12px;
+}
+
+/* Quick Facts */
+
+.facts {
+    background-color: #eee3d3;
+    padding: 25px;
+    margin-top: 30px;
+    border-left: 5px solid #b78345;
+}
+
+.facts ul {
+    padding-left: 25px;
+}
+
+.facts li {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+/* Ending */
+
+.ending {
+    text-align: center;
+    padding: 45px 10px;
+}
+
+.ending p {
+    color: #665347;
+}
+
+/* Footer */
+
+footer {
+    background-color: #38251e;
+    color: #f8eee0;
+    text-align: center;
+    padding: 25px 15px;
+    font-family: Arial, sans-serif;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 5px;
+}
+
+footer a {
+    color: #e4bc7c;
+    font-size: 14px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .tagline {
+        font-size: 16px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
